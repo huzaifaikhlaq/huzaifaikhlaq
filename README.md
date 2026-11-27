@@ -1,168 +1,115 @@
-<div align="center">
+<h1 align="center">Huzaifa Ikhlaq</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123B68,100:2563EB&height=185&section=header&text=HUZAIFA%20IKHLAQ&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER&descAlignY=62&descSize=17" width="100%" alt="Huzaifa Ikhlaq profile header" />
-
-# Hi, there! 👋 I'm Huzaifa Ikhlaq
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3300&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&height=50&lines=Building+scalable+full-stack+applications;Turning+product+ideas+into+real+software;Engineering+reliable+APIs+and+intuitive+UX;Bringing+AI+into+practical+web+products" alt="Animated introduction" />
-
-<p><em>From responsive interfaces and secure APIs to high-performance databases, seamless deployments, and AI-powered features.</em><br/>I build robust software designed for performance, maintainability, and exceptional user experiences.</p>
-
-<p>
-  <a href="mailto:m.huzaifa.ikhlaq@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Huzaifa" />
-  </a>
-  <a href="https://github.com/huzaifaikhlaq?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories" />
-  </a>
-  <a href="https://clothing-website-frontend-opal.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Project-Explore%20VOIRE-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="VOIRE live demo" />
-  </a>
+<p align="center">
+  <strong>Full-Stack Developer | Backend Engineering &amp; System Architecture</strong>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=huzaifaikhlaq&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile views" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Opportunities-success?style=flat-square&logo=gitpod&logoColor=white" alt="Availability" />
+<p align="center">
+  React · Next.js · TypeScript · Node.js · Python · Django
 </p>
 
-<p>📍 <strong>Faisalabad, Pakistan</strong> &nbsp;·&nbsp; 💼 <strong>WODWES LLC</strong> &nbsp;·&nbsp; 🌍 <strong>Open to Full-Time & Remote Roles</strong></p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I am a professional **Full-Stack Developer** with 1.5+ years of hands-on experience designing and delivering production-ready web applications using **React, Next.js, Vue, Nuxt, Node.js, Express, MongoDB, and TypeScript**. 
-
-My core expertise spans across customer-facing architectures, bulletproof backend APIs, advanced state management, performance tuning, and integrating modern AI capabilities into real-world products.
-
-| ⚡ Performance & Caching | 🔐 Backend Architecture | 🤖 Applied AI Solutions |
-| :--- | :--- | :--- |
-| Boosted API and data loading speeds from ~5s to ~1s utilizing Redis caching, TTL, and cache invalidation strategies. | Architected RESTful APIs with JWT authentication, role-based access control (RBAC), validation, and rate limiting. | Integrated AI model providers for intelligent resume parsing, ATS scoring, and automated feedback loops. |
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-  <p><em>Explore selected high-impact applications and the architectural decisions behind them.</em></p>
-</div>
-
-### 01. VOIRE | Full-Stack Luxury Fashion eCommerce
-*A comprehensive retail platform featuring immersive shopping workflows and a robust administrative dashboard.*
-
-<p>
-  <a href="https://clothing-website-frontend-opal.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Open%20App-0D9488?style=flat-square&logo=vercel&logoColor=white" alt="VOIRE demo" /></a>
-  <a href="https://github.com/huzaifaikhlaq/clothing-website-frontend"><img src="https://img.shields.io/badge/Source%20Code-GitHub-334155?style=flat-square&logo=github&logoColor=white" alt="VOIRE source code" /></a>
+<p align="center">
+  Building web applications, SaaS platforms, and reliable backend systems.
 </p>
 
-> **Tech Stack:** React · Node.js · Express · MongoDB · Redux Toolkit · Redis · Docker · Cloudinary
+---
 
-* Developed complete product, category, collection, cart, order processing, authentication, and admin modules.
-* Engineered secure Express/Mongoose REST APIs equipped with JWT verification, pagination, and robust filtering.
-* Optimized response latency significantly using Redis caching layers.
-* Implemented guest and authenticated shopping carts with intelligent automatic merging upon sign-in.
+## About Me
 
-<details>
-<summary><strong>🔎 View Technical Implementation Details</strong></summary>
-<br/>
+I'm a Full-Stack Developer based in Faisalabad, Pakistan, with 2+ years of hands-on experience building and maintaining web applications.
 
-- Redis-backed rate-limiting middleware returning HTTP 429 status on threshold breaches.
-- Dynamic product variant handling and persistent cart syncing across sessions.
-- Containerized frontend (React/Nginx) and backend (Node.js) using Docker.
-</details>
+My primary stack is React, Next.js, TypeScript, Node.js and Express. I also build backend services with Python, Django and Django REST Framework, with a focus on clean architecture, data integrity and maintainable APIs.
+
+I enjoy working across the entire application lifecycle, from database design and business logic to user interfaces, testing and deployment.
+
+## Engineering Focus
+
+| Area | Experience |
+| :--- | :--- |
+| Backend Engineering | REST APIs, authentication, authorization, validation and rate limiting |
+| System Architecture | Domain-based microservices, modular monoliths, multi-tenancy and service-to-service communication |
+| Data & Performance | Relational database design, indexing, transactions, Redis caching and cache invalidation |
+| Asynchronous Processing | Celery workers, scheduled tasks, webhook processing and retry-safe operations |
+| Full-Stack Development | React, Next.js, TypeScript, responsive interfaces and state management |
+| SaaS & Integrations | Subscription billing, payment webhooks and LLM-powered application features |
+
+## Featured Projects
+
+### 01. Temora — Multi-Tenant SaaS Project Management Platform
+
+A Jira-inspired project management platform designed around domain-based backend services and a Next.js frontend.
+
+**Stack:** Next.js · TypeScript · Python · Django · Django REST Framework · PostgreSQL · Redis · Celery · Docker Compose
+
+- Designed separate services for identity, workspaces, projects, issues, sprints and billing.
+- Implemented session-based authentication, workspace membership, role-based permissions and tenant-scoped data access.
+- Built issue tracking with epics, stories, tasks, subtasks and project-specific issue keys.
+- Developed sprint planning, backlog management, issue rollover and burndown metrics.
+- Used database transactions, row-level locking and retry-safe operations to maintain data consistency.
+- Implemented asynchronous processing with Celery and Redis for background tasks.
+- Developing Stripe subscription billing, plan-based resource limits, verified webhooks and subscription reconciliation.
+
+[View source code and architecture](https://github.com/huzaifaikhlaq/Temora)
+
+### 02. VOIRE — Full-Stack E-Commerce Platform
+
+A fashion retail application with a customer storefront, shopping workflows and an administration dashboard.
+
+**Stack:** React · Node.js · Express · MongoDB · Redux Toolkit · Redis · Tailwind CSS · Docker · Cloudinary
+
+- Built product catalogs, categories, collections, shopping carts, order workflows and administrative features.
+- Developed REST APIs with JWT authentication, request validation, filtering, pagination and rate limiting.
+- Improved API responsiveness using Redis caching and cache invalidation.
+- Implemented guest and authenticated shopping carts with automatic merging after sign-in.
+- Integrated Cloudinary for image management and containerized the frontend and backend.
+
+[Frontend repository](https://github.com/huzaifaikhlaq/clothing-website-frontend) · [Backend repository](https://github.com/huzaifaikhlaq/clothing-website-backend) · [Live demo](https://clothing-website-frontend-opal.vercel.app/)
 
 ---
 
-### 02. Resume, CV & Email Signature Builder | SaaS Application
-*A flexible, feature-rich document builder featuring live previews, customizable templates, and AI-assisted optimization.*
+## Technical Stack
 
-> **Tech Stack:** Nuxt 4 · Vue 3 · TypeScript · Pinia · Firebase · Puppeteer · Groq · OpenRouter
+### Languages & Frontend
 
-* Built intuitive resume and email signature editors with draggable layouts and real-time preview rendering.
-* Integrated document import capabilities (PDF/DOCX) alongside server-side A4 PDF generation.
-* Connected AI model APIs for automated applicant tracking system (ATS) scoring and resume grading.
-* Leveraged Firebase Authentication, Firestore, and Pinia stores for user accounts and data persistence.
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,redux,html,css&amp;perline=9" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Redux, HTML and CSS" />
 
-<details>
-<summary><strong>🔎 View Technical Implementation Details</strong></summary>
-<br/>
+TypeScript · JavaScript · Python · React · Next.js · Tailwind CSS · Redux Toolkit
 
-- Utilized PDF.js and Mammoth for robust client-side document parsing.
-- Configured Nuxt/Nitro server endpoints running Puppeteer for high-fidelity PDF exports.
-- Integrated custom rich-text editing components and multi-provider AI connectors (Groq, OpenRouter, Hugging Face).
-</details>
+### Backend & Databases
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,mysql,mongodb,redis,prisma&amp;perline=8" alt="Node.js, Express, Django, PostgreSQL, MySQL, MongoDB, Redis and Prisma" />
 
-## 🧰 Tech Stack & Tools
+Node.js · Express.js · Django · Django REST Framework · PostgreSQL · MySQL · MongoDB · Redis · Prisma · Mongoose · Celery
 
-<div align="center">
+### Development & Deployment
 
-### 🎨 Frontend & UI
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,js,tailwind,html,css,sass&perline=10" alt="Frontend tools" />
-<p><strong>React · Next.js · Vue · Nuxt · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 · SCSS</strong></p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,postman,vscode&amp;perline=7" alt="Docker, Git, GitHub, GitHub Actions, Vercel, Postman and VS Code" />
 
-### ⚙️ Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,redis&perline=5" alt="Backend tools" />
-<p><strong>Node.js · Express.js · MongoDB · Mongoose · Firebase · Redis · RESTful APIs</strong></p>
-
-### 🚀 DevOps, Tools & Workflow
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel,postman,vscode&perline=7" alt="DevOps tools" />
-<p><strong>Docker · GitHub Actions · CI/CD Pipelines · Git · GitHub · Vercel · Postman · VS Code</strong></p>
-
-### 🤖 State Management & AI Integration
-<img src="https://skillicons.dev/icons?i=redux,pinia&perline=2" alt="State management" />
-<p><strong>Redux Toolkit · Pinia · Groq API · OpenRouter · Hugging Face Inference · LLM Prompts</strong></p>
-
-</div>
+Docker · Docker Compose · Git · GitHub · GitHub Actions · CI/CD · Vercel · Postman
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
-### MERN Stack Developer | **WODWES LLC**
-📅 *March 2025 – Present* &nbsp;·&nbsp; 📍 *Faisalabad, Pakistan*
+### Full-Stack Developer — WODWES LLC
 
-* Building and maintaining full-stack web applications across React, Vue, Nuxt, Node.js, Express, and MongoDB.
-* Delivering reusable UI components, bulletproof REST APIs, database schemas, complex state management, and secure authentication workflows.
-* Handling third-party integrations, AI-powered features, performance bottlenecks, debugging, and production deployments.
+*October 2024 – Present · Faisalabad, Pakistan*
 
----
+- Develop and maintain full-stack web applications, reusable UI components and backend APIs.
+- Build authentication workflows, database integrations, business logic and state management.
+- Integrate third-party services and AI-powered features into web applications.
+- Diagnose application issues, improve performance and support deployment workflows.
 
-## 📈 GitHub Activity & Stats
+## Current Focus
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=huzaifaikhlaq&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" height="165" alt="GitHub overview stats" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifaikhlaq&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifaikhlaq&theme=github-compact&hide_border=true&area=true" width="98%" alt="GitHub contribution activity graph" />
-
-<small><sub>Stats widgets are rendered via third-party services and reflect public repositories.</sub></small>
-
-</div>
+- Building maintainable SaaS platforms and distributed backend services.
+- Deepening my understanding of system design, database performance and reliable asynchronous processing.
+- Strengthening automated testing, deployment workflows and practical AI integration.
 
 ---
 
-<div align="center">
+## Contact
 
-<h2>🤝 Let's Connect</h2>
+I'm interested in full-stack and backend engineering opportunities, particularly projects involving SaaS, APIs and system architecture.
 
-<p>Have an exciting full-stack role, a product idea, or a challenging technical problem to solve?<br/><strong>I'd love to hear from you!</strong></p>
-
-<p>
-  <a href="mailto:m.huzaifa.ikhlaq@gmail.com"><img src="https://img.shields.io/badge/Let's%20Talk-Send%20an%20Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-  <a href="https://github.com/huzaifaikhlaq?tab=repositories"><img src="https://img.shields.io/badge/Explore-More%20Projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="More repositories" /></a>
-</p>
-
-<p><sub>Thanks for stopping by! Feel free to explore my repositories. ✨</sub></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:123B68,100:0D1117&height=110&section=footer" width="100%" alt="Footer wave" />
-
-</div>
+[Email](mailto:m.huzaifa.ikhlaq@gmail.com) · [GitHub](https://github.com/huzaifaikhlaq)
