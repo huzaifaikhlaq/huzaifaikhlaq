@@ -1,4 +1,10 @@
-<h1 align="center">Huzaifa Ikhlaq</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:123B68,100:2563EB&amp;height=185&amp;section=header&amp;text=Huzaifa%20Ikhlaq&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;animation=fadeIn&amp;desc=Full-Stack%20Developer&amp;descAlignY=63&amp;descSize=18" width="100%" alt="Huzaifa Ikhlaq — Full-Stack Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1300&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+SaaS+%26+Full-Stack+Applications;Engineering+Reliable+Backend+Systems;Designing+Scalable+APIs+%26+Microservices;Turning+Complex+Problems+into+Software" alt="Engineering focus: full-stack applications, backend systems, APIs and microservices" />
+
+</div>
 
 <p align="center">
   <strong>Full-Stack Developer | Backend Engineering &amp; System Architecture</strong>
@@ -18,7 +24,7 @@
 
 I'm a Full-Stack Developer based in Faisalabad, Pakistan, with 2+ years of hands-on experience building and maintaining web applications.
 
-My primary stack is React, Next.js, TypeScript, Node.js and Express. I also build backend services with Python, Django and Django REST Framework, with a focus on clean architecture, data integrity and maintainable APIs.
+I develop full-stack applications and backend systems using the JavaScript, TypeScript and Python ecosystems, with an emphasis on clean architecture, secure APIs, data integrity and maintainability.
 
 I enjoy working across the entire application lifecycle, from database design and business logic to user interfaces, testing and deployment.
 
@@ -113,3 +119,5 @@ Docker · Docker Compose · Git · GitHub · GitHub Actions · CI/CD · Vercel �
 I'm interested in full-stack and backend engineering opportunities, particularly projects involving SaaS, APIs and system architecture.
 
 [Email](mailto:m.huzaifa.ikhlaq@gmail.com) · [GitHub](https://github.com/huzaifaikhlaq)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,50:123B68,100:0D1117&amp;height=100&amp;section=footer" width="100%" alt="" />
