@@ -57,19 +57,20 @@ A Jira-inspired project management platform designed around domain-based backend
 
 [View source code and architecture](https://github.com/huzaifaikhlaq/Temora)
 
-### 02. VOIRE — Full-Stack E-Commerce Platform
+### 02. Learnix — Learning Management System (LMS)
 
-A fashion retail application with a customer storefront, shopping workflows and an administration dashboard.
+A full-stack learning platform built with a Next.js frontend and domain-based Node.js microservices for course delivery, live classes and payments.
 
-**Stack:** React · Node.js · Express · MongoDB · Redux Toolkit · Redis · Tailwind CSS · Docker · Cloudinary
+**Stack:** Next.js · TypeScript · Node.js · Express · PostgreSQL · Prisma · Redis · BullMQ · Nginx · LiveKit · Stripe · Docker Compose
 
-- Built product catalogs, categories, collections, shopping carts, order workflows and administrative features.
-- Developed REST APIs with JWT authentication, request validation, filtering, pagination and rate limiting.
-- Improved API responsiveness using Redis caching and cache invalidation.
-- Implemented guest and authenticated shopping carts with automatic merging after sign-in.
-- Integrated Cloudinary for image management and containerized the frontend and backend.
+- Designed a pnpm monorepo with separate Identity, Core LMS, Media and Billing services.
+- Implemented an Nginx API gateway, a Next.js backend-for-frontend (BFF), and isolated PostgreSQL databases with service-specific Prisma migrations.
+- Built JWT authentication with refresh-token rotation and role-based access for students, instructors and administrators.
+- Developed course and learning workflows, role-specific dashboards and LiveKit integration for live classes.
+- Integrated media upload and streaming workflows, asynchronous processing with Redis and BullMQ, and Stripe test-mode checkout with verified payment webhooks.
+- Defined shared Zod contracts and OpenAPI documentation to maintain consistent service interfaces.
 
-[Frontend repository](https://github.com/huzaifaikhlaq/clothing-website-frontend) · [Backend repository](https://github.com/huzaifaikhlaq/clothing-website-backend) · [Live demo](https://clothing-website-frontend-opal.vercel.app/)
+[View source code and architecture](https://github.com/huzaifaikhlaq/Learnix)
 
 ---
 
